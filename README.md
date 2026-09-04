@@ -21,6 +21,10 @@ VB.NET WinForms sample whose `frmMain` documents Dave Robinson's coding guidelin
 
 Open `DevGuidelines.sln` in Visual Studio.
 
+## Requirements
+
+- Visual Studio 2008, .NET Framework 3.5
+
 ## Attribution and provenance
 
 - **Assembly company:** Stratatel
