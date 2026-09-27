@@ -27,6 +27,7 @@ Open `DevGuidelines.sln` in Visual Studio.
 
 ## Attribution and provenance
 
+Working copy from my Historical Dev folder `DevGuidelines`.
 - **Assembly company:** Stratatel
 - **Assembly copyright:** Copyright © Stratatel 2008
 
